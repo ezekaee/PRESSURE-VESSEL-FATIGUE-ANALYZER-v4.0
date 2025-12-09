@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<materials>
+    <!-- Carbon Steels -->
+    <material>
+        <name>SA-516 Gr.70</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>485</uts>
+        <yield_strength>260</yield_strength>
+        <fatigue_curve>
+            <A>727.5</A>
+            <B>-0.12</B>
+            <C>194</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-516 Gr.60</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>220</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-516 Gr.65</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>450</uts>
+        <yield_strength>240</yield_strength>
+        <fatigue_curve>
+            <A>675</A>
+            <B>-0.12</B>
+            <C>180</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-285 Gr.A</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>330</uts>
+        <yield_strength>180</yield_strength>
+        <fatigue_curve>
+            <A>495</A>
+            <B>-0.12</B>
+            <C>132</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-285 Gr.B</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>345</uts>
+        <yield_strength>185</yield_strength>
+        <fatigue_curve>
+            <A>517.5</A>
+            <B>-0.12</B>
+            <C>138</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-285 Gr.C</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>380</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>570</A>
+            <B>-0.12</B>
+            <C>152</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-537 CL.1</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>485</uts>
+        <yield_strength>345</yield_strength>
+        <fatigue_curve>
+            <A>727.5</A>
+            <B>-0.12</B>
+            <C>194</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-537 CL.2</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>550</uts>
+        <yield_strength>415</yield_strength>
+        <fatigue_curve>
+            <A>825</A>
+            <B>-0.12</B>
+            <C>220</C>
+        </fatigue_curve>
+    </material>
+    
+    <!-- Low Alloy Steels (Cr-Mo) -->
+    <material>
+        <name>SA-387 Gr.11 CL.2</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-387 Gr.12 CL.2</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>220</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-387 Gr.22 CL.2</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-387 Gr.5 CL.2</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-387 Gr.9 CL.2</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    
+    <!-- Stainless Steels (Austenitic) -->
+    <material>
+        <name>SA-240 304</name>
+        <e_modulus>193000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>515</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>772.5</A>
+            <B>-0.12</B>
+            <C>206</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 304L</name>
+        <e_modulus>193000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>485</uts>
+        <yield_strength>170</yield_strength>
+        <fatigue_curve>
+            <A>727.5</A>
+            <B>-0.12</B>
+            <C>194</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 316</name>
+        <e_modulus>193000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>515</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>772.5</A>
+            <B>-0.12</B>
+            <C>206</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 316L</name>
+        <e_modulus>193000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>515</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>772.5</A>
+            <B>-0.12</B>
+            <C>206</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 321</name>
+        <e_modulus>193000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>515</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>772.5</A>
+            <B>-0.12</B>
+            <C>206</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 347</name>
+        <e_modulus>193000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>515</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>772.5</A>
+            <B>-0.12</B>
+            <C>206</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 310S</name>
+        <e_modulus>193000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>515</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>772.5</A>
+            <B>-0.12</B>
+            <C>206</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 904L</name>
+        <e_modulus>193000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>490</uts>
+        <yield_strength>220</yield_strength>
+        <fatigue_curve>
+            <A>735</A>
+            <B>-0.12</B>
+            <C>196</C>
+        </fatigue_curve>
+    </material>
+    
+    <!-- Stainless Steels (Martensitic/Ferritic) -->
+    <material>
+        <name>SA-240 410</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 430</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 439</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>415</uts>
+        <yield_strength>205</yield_strength>
+        <fatigue_curve>
+            <A>622.5</A>
+            <B>-0.12</B>
+            <C>166</C>
+        </fatigue_curve>
+    </material>
+    
+    <!-- Duplex Stainless -->
+    <material>
+        <name>SA-240 S31803 (2205)</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.30</poisson>
+        <uts>655</uts>
+        <yield_strength>450</yield_strength>
+        <fatigue_curve>
+            <A>982.5</A>
+            <B>-0.12</B>
+            <C>262</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 S32750 (2507)</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.30</poisson>
+        <uts>800</uts>
+        <yield_strength>550</yield_strength>
+        <fatigue_curve>
+            <A>1200</A>
+            <B>-0.12</B>
+            <C>320</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-240 S32760 (Super Duplex)</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.30</poisson>
+        <uts>750</uts>
+        <yield_strength>550</yield_strength>
+        <fatigue_curve>
+            <A>1125</A>
+            <B>-0.12</B>
+            <C>300</C>
+        </fatigue_curve>
+    </material>
+    
+    <!-- High Strength Steels -->
+    <material>
+        <name>SA-517 Gr.70</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>760</uts>
+        <yield_strength>690</yield_strength>
+        <fatigue_curve>
+            <A>1140</A>
+            <B>-0.12</B>
+            <C>304</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SA-517 Gr.100</name>
+        <e_modulus>200000</e_modulus>
+        <poisson>0.3</poisson>
+        <uts>1000</uts>
+        <yield_strength>900</yield_strength>
+        <fatigue_curve>
+            <A>1500</A>
+            <B>-0.12</B>
+            <C>400</C>
+        </fatigue_curve>
+    </material>
+    
+    <!-- Nickel Alloys -->
+    <material>
+        <name>SB-168 Alloy 600</name>
+        <e_modulus>214000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>550</uts>
+        <yield_strength>240</yield_strength>
+        <fatigue_curve>
+            <A>825</A>
+            <B>-0.12</B>
+            <C>220</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SB-443 Alloy 825</name>
+        <e_modulus>195000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>586</uts>
+        <yield_strength>241</yield_strength>
+        <fatigue_curve>
+            <A>879</A>
+            <B>-0.12</B>
+            <C>234.4</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SB-574 Alloy C276</name>
+        <e_modulus>205000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>690</uts>
+        <yield_strength>283</yield_strength>
+        <fatigue_curve>
+            <A>1035</A>
+            <B>-0.12</B>
+            <C>276</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SB-622 Alloy 625</name>
+        <e_modulus>207000</e_modulus>
+        <poisson>0.29</poisson>
+        <uts>758</uts>
+        <yield_strength>345</yield_strength>
+        <fatigue_curve>
+            <A>1137</A>
+            <B>-0.12</B>
+            <C>303.2</C>
+        </fatigue_curve>
+    </material>
+    
+    <!-- Aluminum Alloys -->
+    <material>
+        <name>SB-209 5083</name>
+        <e_modulus>71000</e_modulus>
+        <poisson>0.33</poisson>
+        <uts>290</uts>
+        <yield_strength>145</yield_strength>
+        <fatigue_curve>
+            <A>435</A>
+            <B>-0.12</B>
+            <C>116</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SB-209 6061</name>
+        <e_modulus>69000</e_modulus>
+        <poisson>0.33</poisson>
+        <uts>240</uts>
+        <yield_strength>145</yield_strength>
+        <fatigue_curve>
+            <A>360</A>
+            <B>-0.12</B>
+            <C>96</C>
+        </fatigue_curve>
+    </material>
+    
+    <!-- Titanium Alloys -->
+    <material>
+        <name>SB-265 Gr.2</name>
+        <e_modulus>105000</e_modulus>
+        <poisson>0.34</poisson>
+        <uts>345</uts>
+        <yield_strength>275</yield_strength>
+        <fatigue_curve>
+            <A>517.5</A>
+            <B>-0.12</B>
+            <C>138</C>
+        </fatigue_curve>
+    </material>
+    <material>
+        <name>SB-265 Gr.7</name>
+        <e_modulus>105000</e_modulus>
+        <poisson>0.34</poisson>
+        <uts>345</uts>
+        <yield_strength>275</yield_strength>
+        <fatigue_curve>
+            <A>517.5</A>
+            <B>-0.12</B>
+            <C>138</C>
+        </fatigue_curve>
+    </material>
+</materials>

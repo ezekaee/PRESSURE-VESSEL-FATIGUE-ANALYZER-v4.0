@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help>
+    <section name="welcome">Welcome to Pressure Vessel Fatigue Analyzer</section>
+    <section name="material_help">Select material from database or define custom material properties</section>
+    <section name="geometry_help">Define vessel geometry parameters</section>
+    <section name="nozzle_help">Configure nozzle connections if applicable</section>
+    <section name="loading_help">Define operating conditions and cycles</section>
+    <section name="analysis_help">Set analysis parameters and run calculation</section>
+</help>

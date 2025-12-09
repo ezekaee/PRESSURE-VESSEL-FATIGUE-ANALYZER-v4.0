@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help>
+    <section name="welcome">به تحلیلگر خستگی مخازن تحت فشار خوش آمدید</section>
+    <section name="material_help">مواد را از پایگاه داده انتخاب کنید یا خواص ماده دلخواه را تعریف کنید</section>
+    <section name="geometry_help">هندسه مخزن تحت فشار شامل قطر پوسته، ضخامت و نوع کلاهک را تعریف کنید</section>
+    <section name="nozzle_help">اتصالات نازل شامل ابعاد، تقویت و موقعیت را پیکربندی کنید</section>
+    <section name="loading_help">شرایط عملیاتی شامل محدوده فشار، دما و تعداد سیکل‌ها را تعریف کنید</section>
+    <section name="analysis_help">پارامترهای تحلیل و ضرایب امنیت را تنظیم کنید</section>
+</help>

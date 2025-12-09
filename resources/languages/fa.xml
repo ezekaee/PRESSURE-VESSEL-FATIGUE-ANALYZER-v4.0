@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<language>
+    <string name="app_title">تحلیلگر خستگی مخازن تحت فشار</string>
+    <string name="file">فایل</string>
+    <string name="new">جدید</string>
+    <string name="open">باز کردن...</string>
+    <string name="save">ذخیره</string>
+    <string name="save_as">ذخیره با نام...</string>
+    <string name="exit">خروج</string>
+    <string name="samples">نمونه‌ها</string>
+    <string name="language">زبان</string>
+    <string name="help">راهنما</string>
+    <string name="calculate">محاسبه خستگی</string>
+    <string name="clear">پاک کردن همه</string>
+    <string name="export">خروجی نتایج</string>
+    <string name="material">ماده</string>
+    <string name="geometry">هندسه</string>
+    <string name="nozzle">نازل</string>
+    <string name="loading">بارگذاری</string>
+    <string name="analysis">تحلیل</string>
+    <string name="mat_custom">ماده دلخواه</string>
+</language>
